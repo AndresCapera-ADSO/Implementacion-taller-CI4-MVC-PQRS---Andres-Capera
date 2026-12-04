@@ -1,0 +1,14 @@
+CI_ENVIRONMENT = development
+
+app.baseURL = 'http://localhost:8080/'
+
+database.default.hostname = localhost
+database.default.database = pqrs_system
+database.default.username = root
+database.default.password = 
+database.default.DBDriver = MySQLi
+database.default.DBPrefix =
+database.default.port = 3306
+
+JWT_SECRET = "ClaveSecretaPQRS_AndresCapera2026*#"
+JWT_EXPIRE = 3600
